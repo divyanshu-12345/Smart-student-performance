@@ -1,36 +1,35 @@
 
-# STUDENT PERFORMANCE ANALYSIS
-
 print("===== STUDENT PERFORMANCE ANALYSIS =====")
 
-name = input("Enter Student Name: ")
-roll = input("Enter Roll Number: ")
+students = int(input("Enter number of students: "))
 
-maths = int(input("Enter Maths Marks: "))
-english = int(input("Enter English Marks: "))
-computer = int(input("Enter Computer Marks: "))
-attendance = float(input("Enter Attendance Percentage: "))
+for i in range(students):
 
-total = maths + english + computer
-percentage = total / 3
+    print("\nStudent", i + 1)
 
-print("\n===== STUDENT REPORT =====")
-print("Name:", name)
-print("Roll Number:", roll)
-print("Total Marks:", total)
-print("Percentage:", percentage)
-print("Attendance:", attendance, "%")
+    name = input("Enter Student Name: ")
+    roll = input("Enter Roll Number: ")
 
-if percentage >= 80:
-    print("Grade: A")
-elif percentage >= 60:
-    print("Grade: B")
-elif percentage >= 40:
-    print("Grade: C")
-else:
-    print("Grade: Fail")
-if attendance >= 75:
-    print("Attendance Status: Eligible")
-else:
-    print("Attendance Status: Low Attendance")
+    maths = int(input("Enter Maths Marks: "))
+    english = int(input("Enter English Marks: "))
+    computer = int(input("Enter Computer Marks: "))
 
+    total = maths + english + computer
+    percentage = total / 3
+
+    print("\n----- STUDENT REPORT -----")
+    print("Name:", name)
+    print("Roll Number:", roll)
+    print("Total Marks:", total)
+    print("Percentage:", percentage)
+
+    if percentage >= 80:
+        print("Grade: A")
+    elif percentage >= 60:
+        print("Grade: B")
+    elif percentage >= 40:
+        print("Grade: C")
+    else:
+        print("Grade: Fail")
+
+print("\nAnalysis Completed!")
