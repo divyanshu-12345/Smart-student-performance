@@ -13,6 +13,8 @@ for i in range(students):
     maths = int(input("Enter Maths Marks: "))
     english = int(input("Enter English Marks: "))
     computer = int(input("Enter Computer Marks: "))
+    attendance = float(input("Enter Attendance Percentage: "))
+    
 
     total = maths + english + computer
     percentage = total / 3
@@ -22,6 +24,12 @@ for i in range(students):
     print("Roll Number:", roll)
     print("Total Marks:", total)
     print("Percentage:", percentage)
+    print("Attendance:", attendance, "%")
+
+    if attendance >= 75:
+        print("Attendance Status: Eligible")
+    else:
+        print("Attendance Status: Low Attendance")
 
     if percentage >= 80:
         print("Grade: A")
